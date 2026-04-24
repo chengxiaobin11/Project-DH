@@ -1,0 +1,61 @@
+/********************************************************************************/
+/*   Copyright (c) 2021 Realtek Semiconductor Corp. All rights reserved.        */
+/*                                                                              */
+/*   SPDX-License-Identifier: LicenseRef-Realtek-Proprietary                    */
+/*                                                                              */
+/*   This software component is confidential and proprietary to Realtek         */
+/*   Semiconductor Corp. Disclosure, reproduction, redistribution, in whole     */
+/*   or in part, of this work and its derivatives without express permission    */
+/*   is prohibited.                                                             */
+/********************************************************************************/
+
+//----------------------------------------------------------------------------------------------------
+// ID Code      : TERRAOsdLogoPalette.h
+// Update Note  :
+//----------------------------------------------------------------------------------------------------
+#if(_OSD_EXTEND_256_2BIT_FONTS == _ENABLE)
+BYTE code tPALETTE_LOGO[] =
+{
+0x00,0x00,0x00,
+0x80,0x00,0x00,
+0x00,0x80,0x00,
+0x80,0x80,0x00,
+0x00,0x00,0x80,
+0x80,0x00,0x80,
+0x00,0x80,0x80,
+0x80,0x80,0x80,
+0xc0,0xc0,0xc0,
+0xff,0x00,0x00,
+0x00,0xff,0x00,
+0xff,0xff,0x00,
+0x00,0x00,0xff,
+0xff,0x00,0xff,
+0x00,0xff,0xff,
+0xff,0xff,0xff,
+};	//tPALETTE_LOGO
+
+#endif // End of #if(_OSD_EXTEND_256_2BIT_FONTS == _ENABLE)
+
+#if(_OSD_EXTEND_256_2BIT_FONTS == _DISABLE)
+BYTE code tPALETTE_LOGO[] =
+{
+0x00,0x00,0x00,
+0x80,0x00,0x00,
+0x00,0x80,0x00,
+0x80,0x80,0x00,
+0x00,0x00,0x80,
+0x80,0x00,0x80,
+0x00,0x80,0x80,
+0x80,0x80,0x80,
+0xc0,0xc0,0xc0,
+0xff,0x00,0x00,
+0x00,0xff,0x00,
+0xff,0xff,0x00,
+0x00,0x00,0xff,
+0xff,0x00,0xff,
+0x00,0xff,0xff,
+0xff,0xff,0xff,
+};	//tPALETTE_LOGO
+
+#endif // End of #if(_OSD_EXTEND_256_2BIT_FONTS == _DISABLE)
+

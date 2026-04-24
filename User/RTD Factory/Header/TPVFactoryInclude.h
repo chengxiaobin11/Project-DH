@@ -1,0 +1,2 @@
+extern bit TPVDFMAutoConfigByPass(void);
+

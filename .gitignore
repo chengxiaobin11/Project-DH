@@ -1,0 +1,29 @@
+# ignore compiler output
+Output/
+*.si4project
+
+# ignore uVision backup files
+*.Opt
+*.Bak
+*.uvopt
+*.uvgui.*
+*.IAB
+*.IAD
+*.IMB
+*.IMD
+*.PFI
+*.PO
+*.PR
+*.PRI
+*.PS
+*.SearchResults
+*.WK3
+*.Uv2
+*.Uvproj
+GPATH
+GRTAGS
+GTAGS
+
+# ignore hidden folders
+.*
+!/.gitignore
